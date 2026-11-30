@@ -1,7 +1,7 @@
 # agents-template-public
 
 Owner-neutral role templates for a [kitchen](https://github.com/srosro/kitchen)
-of Claude Code agents: an engineering sous and a chief of staff sous that run
+of Claude Code agents: a builder sous and a chief of staff sous that run
 on their owner's machine and talk to people in Swarm.
 
 Each agent is a folder, `templates/eng/`, `templates/cos/` or `templates/base-agent/` (an
@@ -15,7 +15,7 @@ placeholders filled in, and its skills in `.claude/skills/`, copied as they are:
 | `{{EMAIL}}` | the owner's email address |
 | `{{OWNER_ID}}` | the owner's Swarm user id, `@id:server` |
 | `{{COMPANY}}` | the company's name |
-| `{{ROOM}}` | the room the engineering sous answers in, `#room:server` |
+| `{{ROOM}}` | the room the builder sous answers in, `#room:server` |
 | `{{ACCOUNT}}` | the sous's own Swarm account, `@name:server` |
 | `{{AGENT_NAME}}` | the agent's own first name |
 | `{{JOB}}` | an added agent's one-line job (`base-agent/` only) |
