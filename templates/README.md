@@ -4,7 +4,7 @@ Each agent has its own folder here, holding what install.sh puts in that agent's
 
 | Agent | Folder |
 |---|---|
-| Builder | `eng/` |
+| Builder | `builder/` |
 | Chief of staff | `cos/` |
 | An agent the owner added later, with a one-line job | `base-agent/` |
 | Knightwatch, the PR reviewer | `knightwatch/` |

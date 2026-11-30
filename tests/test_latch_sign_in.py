@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 TEMPLATES = Path(__file__).resolve().parent.parent / "templates"
-AGENTS = ["cos", "eng", "base-agent"]
+AGENTS = ["cos", "builder", "base-agent"]
 
 # A latch that logs each call, one line of arguments, and answers as the test sets it up: `app` opens or fails,
 # `status --local` says logged in from its Nth call on (never with LOGIN_AFTER unset), `login --events` prints

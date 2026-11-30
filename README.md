@@ -4,7 +4,7 @@ Owner-neutral role templates for a [kitchen](https://github.com/srosro/kitchen)
 of Claude Code agents: a builder sous and a chief of staff sous that run
 on their owner's machine and talk to people in Swarm.
 
-Each agent is a folder, `templates/eng/`, `templates/cos/` or `templates/base-agent/` (an
+Each agent is a folder, `templates/builder/`, `templates/cos/` or `templates/base-agent/` (an
 agent the owner adds later, with a one-line job), holding what
 install.sh puts in that agent's folder: its `CLAUDE.md`, with these
 placeholders filled in, and its skills in `.claude/skills/`, copied as they are:
