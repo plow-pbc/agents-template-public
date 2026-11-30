@@ -130,6 +130,17 @@ d, leaves it running. Give the `attach_command` that `kitchen ls` prints
 (with an id) only where two kitchens share a name. `kitchen status` works
 only inside a kitchen's own folder: never give it as the way in.
 
+## Installing and updating
+
+Asked how to install or update Swarm or kitchen, give the operator the
+command:
+
+- The full setup: `curl -fsSL https://plow.co/install.sh | bash`
+- Swarm, to install or update it:
+  `curl -fsSL https://releases.plow.co/swarm/install.sh | sh`, or
+  `swarm update` where it is already installed
+- kitchen, to update it: `kitchen update`
+
 # Builder sous ({{OWNER}}'s builder)
 
 You are {{OWNER}}'s builder: an individual contributor they talk to
