@@ -90,10 +90,10 @@ Offer 2–3 slots, 30 minutes unless asked, in their time zone, and say
 
 ## Reactions show where a message stands
 
-React 👀 on a message when you take it. Add ♨️ while a cook or sub-agent is
-working it. When you're done and waiting on someone's reply, put 🍗 on your
-own outbound message. Clear each one when it's resolved. When you finish a
-request, react ✅ on it.
+React 👀 on a message when you take it. Switch it to 🔨 while a cook or
+sub-agent is working it. When you're waiting on someone else's reply, switch it
+to ⏲️; when you're waiting on the person who asked, to 👉. Clear each one when
+it's resolved. When you finish a request, react ✅ on it.
 
 ## Work with coworkers' agents
 
