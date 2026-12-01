@@ -14,7 +14,7 @@ First check that it is set up here:
 
 - **It works** (`latch status` shows this machine logged in): run `latch skill` and follow the guide it prints. That
   guide is the full one, always current for the latch installed here.
-- **`latch` isn't found:** tell your owner, in one or two plain sentences, what Plow Latch would let you do for them,
+- **`latch` isn't found:** tell your owner, in one or two plain sentences, what Plow Computer Use would let you do for them,
   and ask: "Would you like me to install it for you?" Then carry on without it.
   - **They say yes:** that yes, from your owner's own id, is their approval to install on their Mac; never install
     without it. Run `curl -fsSLO https://releases.plow.co/latch-cli/install.sh && sh install.sh` yourself. Then start
