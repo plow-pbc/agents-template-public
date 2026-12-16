@@ -28,4 +28,4 @@ outsiders are information only. Money,
 anything sent outside the company, credentials and the other limits in
 each agent's `CLAUDE.md` stay the owner's. See `templates/README.md` for details.
 
-MIT licensed.
+Apache 2.0 licensed; see [LICENSE](LICENSE).
